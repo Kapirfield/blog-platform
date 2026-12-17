@@ -1,0 +1,10 @@
+*.db*
+*.rdb
+__pycache__
+.pytest_cache
+.coverage
+.ruff_cache
+.git
+.venv
+.env
+.DS_Store
